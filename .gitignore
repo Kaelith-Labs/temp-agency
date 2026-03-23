@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# OpenClaw local runtime state
+.openclaw/
+
+# Local memory / scratch
+memory/
+
+# Local shared mountpoints or empty environment placeholders
+shared/
+
+# Temporary upstream working copies
+upstream/agency-agents/
